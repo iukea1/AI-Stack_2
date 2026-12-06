@@ -3,3 +3,6 @@ open-webui/*
 searxng/*
 #igonore environment variables
 env/*
+
+# local secrets: copy .env.example to .env
+.env
